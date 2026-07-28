@@ -9,12 +9,13 @@ wheels/
 # Virtual environments
 .venv
 
-# Symlink to the lab data (../psycontrol/NICE-EEG/data); recreate with
-#   ln -sfn ../psycontrol/NICE-EEG/data data
-data
+# Each project's symlink to its raw recordings -- never commit the data itself.
+# Recreate with: ln -sfn <path-to-data> projects/<name>/data
+# (or set the project's env_var instead; see its README).
+projects/*/data
 
 # Generated QC reports
-reports/
+projects/*/reports/
 
 # IDE
 .idea/
