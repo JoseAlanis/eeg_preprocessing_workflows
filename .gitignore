@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Symlink to the lab data (../psycontrol/NICE-EEG/data); recreate with
+#   ln -sfn ../psycontrol/NICE-EEG/data data
+data
+
+# Generated QC reports
+reports/
+
+# IDE
+.idea/
